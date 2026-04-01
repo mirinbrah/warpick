@@ -1,0 +1,12 @@
+name: WarPickaxe
+version: '1.0'
+main: player.warpickaxe.WarPickaxe
+api-version: '1.21'
+commands:
+  givepickaxe:
+    description: Выдать Кирку Войны
+    permission: warpickaxe.give
+    permission-message: "§cУ вас нет прав!"
+permissions:
+  warpickaxe.give:
+    default: op
